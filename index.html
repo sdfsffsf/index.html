@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя перша вебсторінка</title>
+    <meta name="keywords" content="персональна сторінка Івана, Іван Ученик">
+    <meta name="description" content="Персональна сторінка Івана Ученика">
+    <link href="style.css" rel="stylesheet" type="text/css">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(90deg, #4facfe 0%, #00f2fe 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        nav {
+            background: #333;
+            padding: 15px;
+            text-align: center;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #4facfe;
+        }
+        
+        .content {
+            padding: 40px;
+            text-align: center;
+        }
+        
+        .robot-container {
+            display: inline-block;
+            background: lightgray;
+            padding: 20px;
+            border-radius: 15px;
+            margin: 20px 0;
+        }
+        
+        .robot-img {
+            border: 5px solid #333;
+            border-radius: 10px;
+            width: 200px;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+        
+        .welcome-text {
+            font-size: 1.2em;
+            color: #555;
+            margin: 20px 0;
+        }
+        
+        .audio-section {
+            margin: 30px 0;
+            padding: 20px;
+            background: #f0f0f0;
+            border-radius: 10px;
+        }
+        
+        .qr-code {
+            width: 150px;
+            margin: 20px auto;
+            display: block;
+        }
+        
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        
+        /* Стилі для форми контактів */
+        .contact-form {
+            max-width: 500px;
+            margin: 40px auto;
+            padding: 30px;
+            background: #f9f9f9;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        
+        .contact-form h2 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+        
+        table {
+            width: 100%;
+        }
+        
+        td {
+            padding: 10px;
+            text-align: left;
+        }
+        
+        td:first-child {
+            width: 30%;
+            font-weight: bold;
+            color: #555;
+        }
+        
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 1em;
+            transition: border-color 0.3s;
+        }
+        
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        textarea:focus {
+            border-color: #4facfe;
+            outline: none;
+        }
+        
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+        
+        input[type="submit"] {
+            background: linear-gradient(90deg, #4facfe 0%, #00f2fe 100%);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 1.1em;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        input[type="submit"]:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(79, 172, 254, 0.4);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Це особиста сторінка Івана</h1>
+        </header>
+        
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="art.html">Art</a>
+            <a href="contact.html">Contact me</a>
+        </nav>
+        
+        <div class="content">
+            <p class="welcome-text">Ласкаво прошу на мою особисту вебсторінку!</p>
+            
+            <div class="robot-container">
+                <!-- Замість робота можна використати будь-яке зображення -->
+                <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=300&h=400&fit=crop" 
+                     alt="Робот" 
+                     class="robot-img">
+            </div>
+            
+            <div class="audio-section">
+                <h3>🎵 Моя улюблена музика</h3>
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://example.com" 
+                     alt="QR-код" 
+                     class="qr-code">
+                
+                <audio controls>
+                    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                    Ваш браузер не підтримує аудіо елемент.
+                </audio>
+            </div>
+        </div>
+        
+        <!-- Форма контактів -->
+        <div class="contact-form">
+            <h2>📧 Зв'яжіться зі мною</h2>
+            <form action="contactForm.php" method="post" id="form1">
+                <table>
+                    <tr>
+                        <td>Ім'я:</td>
+                        <td><input type="text" name="name" placeholder="Введіть ваше ім'я" required></td>
+                    </tr>
+                    <tr>
+                        <td>E-mail:</td>
+                        <td><input type="email" name="email" placeholder="your@email.com" required></td>
+                    </tr>
+                    <tr>
+                        <td>Повідомлення:</td>
+                        <td>
+                            <textarea name="message" rows="5" cols="40" placeholder="Напишіть ваше повідомлення..." required></textarea>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td>
+                            <input type="submit" value="Відправити повідомлення">
+                        </td>
+                    </tr>
+                </table>
+            </form>
+        </div>
+        
+        <footer>
+            <p>&copy; 2024 Іван. Всі права захищено.</p>
+        </footer>
+    </div>
+</body>
+  </html>
+  
